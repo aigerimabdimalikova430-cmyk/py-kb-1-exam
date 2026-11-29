@@ -1,1 +1,28 @@
+sessions = []
 
+
+def add_session():
+    movie = input("Enter movie name: ")
+    time = input("Enter session time: ")
+    hall = input("Enter hall number: ")
+
+    session = {
+        "movie": movie,
+        "time": time,
+        "hall": hall
+    }
+
+    sessions.append(session)
+    print("Session added successfully!")
+
+
+def show_sessions():
+    if not sessions:
+        print("No sessions available.")
+        return
+
+    for session in sessions:
+        print("--------------------")
+        print("Movie:", session["movie"])
+        print("Time:", session["time"])
+        print("Hall:", session["hall"])
